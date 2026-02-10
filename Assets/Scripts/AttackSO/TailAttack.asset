@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49b1f1df99030cf4488749f2b5df1454, type: 3}
+  m_Name: TailAttack
+  m_EditorClassIdentifier: 
+  attackName: 
+  coolDownTime: 5
+  damage: 15
+  range: 10
+  duration: 2.5
+  attackSFX: {fileID: 8300000, guid: ac788e69151e5f647adf917d2d0f3910, type: 3}

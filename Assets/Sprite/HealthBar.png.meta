@@ -1,0 +1,369 @@
+fileFormatVersion: 2
+guid: 015e46c61ce7b314981b97fc049d5d71
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HealthBar_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 663
+        width: 1408
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0e011f8ac49aa94bb2abc47f3d4b2f6
+      internalID: 807836339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthBar_24
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 459
+        width: 601
+        height: 105
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f11346f5f035b74dba7466fdefec7d5
+      internalID: 578159158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthBar_25
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 455
+        width: 669
+        height: 112
+      alignment: 6
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bda3242c7e6b6a64e854553e6880447c
+      internalID: 57582616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthBar_46
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 408
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7893389008e92234392033c3dc4a0320
+      internalID: 618410833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthBar_71
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 159
+        width: 1410
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c9cd9e92475ac5429874d18a6d0bb8d
+      internalID: 2111657153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthBar_72
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 400
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3b4147f656d17c4e938dd8648ac7249
+      internalID: -1229802613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HealthBar_80
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17af1cc316f862c4193e0ca8a0975225
+      internalID: 1809776787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e1897d8b105242b44896002473d5cb32
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HealthBar_0: 807836339
+      HealthBar_1: 647124945
+      HealthBar_10: -968117489
+      HealthBar_11: -1221599127
+      HealthBar_12: 866444296
+      HealthBar_13: 1858311143
+      HealthBar_14: 1803145049
+      HealthBar_15: 1544781981
+      HealthBar_16: 437204013
+      HealthBar_17: 1379838038
+      HealthBar_18: 1724608151
+      HealthBar_19: -1011047323
+      HealthBar_2: -2004872059
+      HealthBar_20: 225226822
+      HealthBar_21: -136411277
+      HealthBar_22: -537709815
+      HealthBar_23: -1376304414
+      HealthBar_24: 578159158
+      HealthBar_25: 57582616
+      HealthBar_26: -1174009497
+      HealthBar_27: 1650418060
+      HealthBar_28: -773730337
+      HealthBar_29: 1710349512
+      HealthBar_3: -1205847417
+      HealthBar_30: 987900130
+      HealthBar_31: 1164995928
+      HealthBar_32: -205439787
+      HealthBar_33: -1348840342
+      HealthBar_34: -19588503
+      HealthBar_35: -1091490148
+      HealthBar_36: -1446031207
+      HealthBar_37: -973935410
+      HealthBar_38: -361491288
+      HealthBar_39: -1336347264
+      HealthBar_4: -777206641
+      HealthBar_40: 1054419413
+      HealthBar_41: -1996662910
+      HealthBar_42: 676170770
+      HealthBar_43: 1058746626
+      HealthBar_44: 1179126067
+      HealthBar_45: -1578036837
+      HealthBar_46: 618410833
+      HealthBar_47: -1660625977
+      HealthBar_48: -395505422
+      HealthBar_49: 227764591
+      HealthBar_5: -602567599
+      HealthBar_50: 761397261
+      HealthBar_51: -34988829
+      HealthBar_52: -2147375559
+      HealthBar_53: 2090600895
+      HealthBar_54: -1805041644
+      HealthBar_55: -1063206348
+      HealthBar_56: -1096363779
+      HealthBar_57: 536375427
+      HealthBar_58: -216880132
+      HealthBar_59: -712778679
+      HealthBar_6: -953447989
+      HealthBar_60: 1482500341
+      HealthBar_61: -1805219502
+      HealthBar_62: 1873102025
+      HealthBar_63: 1849912047
+      HealthBar_64: 1092927611
+      HealthBar_65: 257858560
+      HealthBar_66: 244819491
+      HealthBar_67: -2007649468
+      HealthBar_68: -770855355
+      HealthBar_69: -1327738622
+      HealthBar_7: 524308246
+      HealthBar_70: -141984653
+      HealthBar_71: 2111657153
+      HealthBar_72: -1229802613
+      HealthBar_73: -165150645
+      HealthBar_74: 428142448
+      HealthBar_75: 2133763117
+      HealthBar_76: 1404442438
+      HealthBar_77: 1834372125
+      HealthBar_78: 1919381872
+      HealthBar_79: 770943316
+      HealthBar_8: -1357360360
+      HealthBar_80: 1809776787
+      HealthBar_81: 1948847139
+      HealthBar_82: 1245178245
+      HealthBar_83: 375760234
+      HealthBar_84: -253025328
+      HealthBar_9: 315205763
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
